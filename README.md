@@ -56,3 +56,28 @@ npm run test:smoke
 ```bash
 npm run report
 ```
+
+## Project Structure
+
+DEMOQA1-Project/
+├── .github/
+│   └── workflows/
+│       └── playwright.yml      # GitHub Actions CI pipeline
+│
+├── Prompts/                    # MCP / AI prompts
+│
+├── tests/
+│   ├── api/                    # API test cases
+│   ├── regression/             # Regression suite
+│   ├── ui/                     # UI automation tests
+│   ├── pageObjects/            # Page Object Model classes
+│   ├── data/                   # Test data and fixtures
+│   └── example.spec.js
+│
+├── playwright.config.js        # Playwright configuration
+├── package.json                # Dependencies and scripts
+├── README.md                   # Project documentation
+└── .gitignore
+
+
+## Created by Christian Otarola using MCP server with Playwright
